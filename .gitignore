@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 資料檔
+# output/
+# *.json
+# *.jsonl
+
+# environment files
+# *.env

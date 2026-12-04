@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "city": "Taipei",
+    "score": 88.5
+  },
+  {
+    "id": 2,
+    "name": "Bob",
+    "city": "Taichung",
+    "score": 92.0
+  },
+  {
+    "id": 3,
+    "name": "Carol",
+    "city": "Kaohsiung",
+    "score": 75.25
+  },
+  {
+    "id": 4,
+    "name": "陳小明",
+    "city": "台北",
+    "score": 60
+  },
+  {
+    "id": 5,
+    "name": "林小美",
+    "city": "新竹",
+    "score": 97.75
+  }
+]
