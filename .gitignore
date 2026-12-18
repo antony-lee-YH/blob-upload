@@ -10,3 +10,8 @@ __pycache__/
 
 # environment files
 # *.env
+.env.blob
+
+# 要上傳的資料（保留資料夾結構的 .gitkeep）
+upload_folder/**/*.json
+upload_folder/**/*.jsonl
